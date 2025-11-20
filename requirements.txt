@@ -1,0 +1,10 @@
+streamlit>=1.38
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-groq
+langchain-community
+langchain-core
+tavily-python
+duckduckgo-search
+python-dotenv
+streamlit-ace
